@@ -4,6 +4,14 @@
 // Linjer der starter med "**" og slutter med "**" vises som overskrift. "- " bliver til et punkt.
 // Tallet på klokken = antal opdateringer, man ikke har set endnu.
 
+# 2 | 14.12.2026
+[da]
+**Nyt**
+- Test dansk
+[en]
+**New**
+- Test english
+
 # 1 | 14.12.2026
 [da]
 **Nyt**
