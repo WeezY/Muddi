@@ -7,10 +7,10 @@
 # 2 | 22.12.2026
 [da]
 **Nyt**
-- Test dansk
+- God Jul til alle
 [en]
 **New**
-- Test english
+- Merry Christmas to everyone
 
 # 1 | 14.12.2026
 [da]
