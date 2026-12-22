@@ -1,0 +1,39 @@
+// Opdateringslog til notifikationsklokken på startskærmen.
+// Ny opdatering: tilføj en ny blok ØVERST med et højere nummer.
+// Format:  "# <nummer> | <dato>", derefter [da] og [en] med teksten.
+// Linjer der starter med "**" og slutter med "**" vises som overskrift. "- " bliver til et punkt.
+// Tallet på klokken = antal opdateringer, man ikke har set endnu.
+
+# 1 | 14.12.2026
+[da]
+**Nyt**
+- Gevinster i 3D: Kortbagsider, du har vundet, kan nu ses som et 3D-kort, der drejer rundt. Swipe med fingeren eller træk med musen for at dreje det selv. Knib eller brug musehjulet for at zoome ind på bagsiden og se detaljerne, og dobbelttryk for at zoome ud igen. Forsiden er det kortsæt, du har valgt i Options.
+- Tilfældigt udseende: I Options kan du sætte flueben ved "Tilfældig hvert spil" for baggrund, kort og kortbagside, hver for sig eller alle tre. Så får hvert spil sit eget look.
+- Swipe i Options: Bladr mellem baggrunde, kort og kortbagsider ved at swipe til højre og venstre. Pilene er der stadig.
+- Multiplayer-statistik: Under Stats tælles multiplayer-sejre og -nederlag nu for sig selv. Vundet og Tabt viser spil mod computeren.
+- Notifikationsklokke: Her på startskærmen kan du nu se, hvad der er nyt i spillet.
+**Forbedringer**
+- Når du vinder en bonus, er "Vis"-knappen nu større og pulserer, så du ikke overser den.
+- Trykker du "Anvend" på en ny bonus, bruges den i næste spil, også selvom du har tilfældigt udseende slået til.
+- Anvend-knappen har samme størrelse som de andre knapper.
+**Rettelser**
+- Multiplayer virker nu på Android, så du kan hoste og joine.
+- Rettet en fejl i multiplayer, hvor man ikke kunne trække sine kort, hvis man lagde et kort, mens modstanderen valgte "Behold eller spil".
+- Rettet, at man efter en afbrudt forbindelse ikke kunne starte et nyt multiplayerspil som host.
+- Pilen på Stats-knappen vises nu også på Android.
+[en]
+**New**
+- Achievements in 3D: Card backs you've won can now be viewed as a spinning 3D card. Swipe or drag with the mouse to turn it yourself. Pinch or use the mouse wheel to zoom in on the back, and double-tap to zoom out again. The front shows the card set you picked in Options.
+- Random look: In Options you can tick "Random every game" for background, cards and card back, separately or all three, so every game gets its own look.
+- Swipe in Options: Swipe left and right to browse backgrounds, cards and card backs. The arrows are still there.
+- Multiplayer stats: Stats now count multiplayer wins and losses separately. Won and Lost show games against the computer.
+- Notification bell: Right here on the start screen you can now see what's new in the game.
+**Improvements**
+- When you win a bonus, the "Show" button is now bigger and pulses, so you won't miss it.
+- Tapping "Apply" on a new bonus uses it in your next game, even if random look is turned on.
+- The Apply button is now the same size as the other buttons.
+**Fixes**
+- Multiplayer now works on Android, so you can host and join.
+- Fixed a multiplayer bug where you couldn't drag your cards after playing a card while your opponent was choosing "Keep or Play".
+- Fixed not being able to host a new multiplayer game after a lost connection.
+- The arrow on the Stats button now shows on Android too.
