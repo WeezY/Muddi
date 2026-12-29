@@ -6,6 +6,48 @@
 // Platforme: [Apple] er iPhone/iPad og [Android] er Android. [PC] er computer-udgaverne, Windows, Mac, Linux og browser-udgaven med.
 // Flere platforme: du kan skrive [da][Android][Apple], så gælder teksten begge steder.
 
+# 3 | 29.12.2026
+[da]
+**Nyt**
+[da][PC]
+- 3–4 spillere mod computeren: Vælg 2, 3 eller 4 spillere, når du starter et nyt spil. De ekstra modstandere sidder til venstre og højre og spiller ind mod bunken. Turen går med uret. Er du ny, anbefaler vi at starte med 2 spillere.
+- Online med 3–4 spillere: Når du laver en lobby, kan du vælge, hvor mange I skal være. Spillet starter, når alle er med, og en gylden glød viser, hvis tur det er.
+- Navne ved bordet: I onlinespil står hver spillers Steam-navn ved deres plads.
+- Skjul mit Steam-navn: Sæt flueben i lobbyen, før du laver eller joiner et spil, så ser de andre bare "Spiller 2" osv.
+[da]
+- Omkamp i multiplayer: Efter et onlinespil kan I spille igen med det samme. Alle skal sige ja.
+- Ny belønning ved 100 sejre: Hjerte-emblem, en ny kortbagside og et nyt kortsæt med skrå hjørner.
+**Forbedringer**
+- Vinder du flere gevinster på én gang, ligger de nu bag én "Vis gevinst"-knap, og du kan bladre mellem dem.
+- Kortsæt og kortbagsider passer altid sammen: Vælger du et sæt med skrå hjørner, skifter bagsiden automatisk med.
+- Lydstyrken ændres med det samme, mens du trækker i skyderne.
+- Alle tekster i spillet findes nu på både dansk og engelsk.
+**Rettelser**
+- Mange rettelser i multiplayer: Kort kunne ende forskellige steder hos de to spillere, og spillet kunne gå i stå, når begge gjorde noget på samme tid. Det gjaldt især "Behold eller spil", byt med bunken, blinde kort og slutningen af spillet.
+- Omkamp i multiplayer virker nu. Før kom spørgsmålet ikke frem.
+- Rettet, at bunken ikke altid blev taget, når man flyttede kort mellem sine pladser og ikke kunne lægge noget.
+- Rettet en fejl, når man byttede med bunken, mens nedtællingen kørte.
+[en]
+**New**
+[en][PC]
+- 3–4 players vs. the computer: Pick 2, 3 or 4 players when you start a new game. The extra opponents sit left and right, facing the pile. Turns go clockwise. New to the game? We recommend starting with 2 players.
+- Online with 3–4 players: When you create a lobby, choose how many players you want. The game starts when everyone has joined, and a golden glow shows whose turn it is.
+- Names at the table: In online games, each player's Steam name is shown at their seat.
+- Hide my Steam name: Tick the box in the lobby before you create or join a game, and the others just see "Player 2" etc.
+[en]
+- Multiplayer rematch: After an online game you can play again right away. Everyone has to say yes.
+- New 100-win reward: A heart emblem, a new card back and a new card set with angled corners.
+**Improvements**
+- Win several rewards at once and they now sit behind a single "Show reward" button, where you can page through them.
+- Card sets and card backs always match: Pick a set with angled corners and the back switches along with it.
+- Volume changes right away while you drag the sliders.
+- All texts in the game are now available in both Danish and English.
+**Fixes**
+- Many multiplayer fixes: Cards could end up in different places for the two players, and the game could get stuck when both did something at the same time. This affected "Keep or play", swapping with the pile, blind cards and the end of the game in particular.
+- Multiplayer rematch now works. Before, the question never showed up.
+- Fixed the pile not always being taken when you moved cards between your slots and couldn't play.
+- Fixed a bug when swapping with the pile during the countdown.
+
 # 2 | 24.12.2026
 [da]
 **Nyt**
