@@ -3,6 +3,7 @@
 // Format:  "# <nummer> | <dato>", derefter [da] og [en] med teksten.
 // Linjer der starter med "**" og slutter med "**" vises som overskrift. "- " bliver til et punkt.
 // Tallet på klokken = antal opdateringer, man ikke har set endnu.
+// Platforme: [Apple] er iPhone/iPad og [Android] er Android. [PC] er computer-udgaverne, Windows, Mac, Linux og browser-udgaven med.
 
 # 2 | 24.12.2026
 [da]
