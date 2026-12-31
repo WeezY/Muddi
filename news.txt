@@ -7,12 +7,12 @@
 // Flere platforme: du kan skrive [da][Android][Apple], så gælder teksten begge steder.
 
 # 4 | 31.12.2026
-**Nyt**
 [da]
-Godt nytår til alle
+**Nyt**
+- Godt nytår til alle
 [en]
 **New**
-Happy New Year to everyone
+- Happy New Year to everyone
 
 # 3 | 29.12.2026
 [da]
